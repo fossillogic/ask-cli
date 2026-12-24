@@ -27,6 +27,7 @@
 
 #include <fossil/sys/framework.h>
 #include <fossil/io/framework.h>
+#include <fossil/fi/framework.h>
 #include <fossil/math/framework.h>
 
 #ifdef _WIN32
